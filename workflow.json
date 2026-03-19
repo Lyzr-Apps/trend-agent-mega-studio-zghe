@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Query", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Market Trend Manager", "nodeCategory": "agent"},
+    {"id": "research_agent", "type": "Agent", "label": "Market Research Agent", "nodeCategory": "agent"},
+    {"id": "synthesis_agent", "type": "Agent", "label": "Trend Synthesis Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Trend Report", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "research_agent"},
+    {"source": "manager_agent", "target": "synthesis_agent"},
+    {"source": "research_agent", "target": "output_node"},
+    {"source": "synthesis_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "manager_agent": {
+      "agent_id": "69bbb7d2d2f7c074eaba91fb",
+      "name": "Market Trend Manager",
+      "role": "Market Intelligence Coordinator",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "is_manager": true,
+      "managed_agents": ["69bbb7c171c2e4b7307af17c", "69bbb7c1fecd305357864e4c"]
+    },
+    "research_agent": {
+      "agent_id": "69bbb7c171c2e4b7307af17c",
+      "name": "Market Research Agent",
+      "role": "Market Research Specialist",
+      "model": "sonar-pro",
+      "provider": "perplexity",
+      "temperature": 0.2,
+      "top_p": 1,
+      "is_manager": false
+    },
+    "synthesis_agent": {
+      "agent_id": "69bbb7c1fecd305357864e4c",
+      "name": "Trend Synthesis Agent",
+      "role": "Trend Analysis Expert",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "is_manager": false
+    }
+  }
+}

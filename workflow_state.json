@@ -1,0 +1,20 @@
+{
+  "agent_ids": {
+    "manager_agent": "69bbb7d2d2f7c074eaba91fb",
+    "research_agent": "69bbb7c171c2e4b7307af17c",
+    "synthesis_agent": "69bbb7c1fecd305357864e4c"
+  },
+  "primary_agent_id": "69bbb7d2d2f7c074eaba91fb",
+  "agent_type": "json",
+  "capabilities": {
+    "image_output": false,
+    "voice": false,
+    "file_output": false,
+    "knowledge_base": false,
+    "scheduled": false
+  },
+  "pattern": "manager-subagent",
+  "managed_agents": {
+    "69bbb7d2d2f7c074eaba91fb": ["69bbb7c171c2e4b7307af17c", "69bbb7c1fecd305357864e4c"]
+  }
+}
