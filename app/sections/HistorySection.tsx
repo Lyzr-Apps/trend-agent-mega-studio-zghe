@@ -92,7 +92,7 @@ export default function HistorySection({ reports, onViewReport }: HistorySection
         </div>
 
         {paginated.length === 0 ? (
-          <Card className="py-16" style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card className="py-16" style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardContent className="flex flex-col items-center justify-center text-center">
               <FiClock className="w-10 h-10 text-muted-foreground/40 mb-3" />
               <p className="text-sm font-medium text-muted-foreground">No reports found</p>
@@ -107,7 +107,7 @@ export default function HistorySection({ reports, onViewReport }: HistorySection
               <Card
                 key={report.id}
                 className="cursor-pointer transition-all duration-200 hover:shadow-md hover:-translate-y-0.5"
-                style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}
+                style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}
                 onClick={() => onViewReport(report)}
               >
                 <CardContent className="p-4 space-y-2">

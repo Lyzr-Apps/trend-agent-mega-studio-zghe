@@ -89,9 +89,9 @@ export default function LoginSection({ onLogin }: LoginSectionProps) {
   return (
     <div
       className="min-h-screen flex items-center justify-center p-4"
-      style={{ background: 'linear-gradient(135deg, hsl(160 40% 94%) 0%, hsl(180 35% 93%) 30%, hsl(160 35% 95%) 60%, hsl(140 40% 94%) 100%)' }}
+      style={{ background: 'linear-gradient(135deg, hsl(220 20% 7%) 0%, hsl(220 22% 9%) 30%, hsl(225 20% 8%) 60%, hsl(220 20% 7%) 100%)' }}
     >
-      <Card className="w-full max-w-md shadow-lg" style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+      <Card className="w-full max-w-md shadow-lg" style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
         <CardHeader className="text-center space-y-2">
           <div className="flex items-center justify-center gap-2 mb-2">
             <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">

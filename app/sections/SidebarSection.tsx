@@ -24,7 +24,7 @@ export default function SidebarSection({ activeScreen, onNavigate, userName, use
   ]
 
   return (
-    <div className="w-64 h-screen flex flex-col border-r border-border bg-card" style={{ background: 'rgba(255,255,255,0.6)', backdropFilter: 'blur(16px)' }}>
+    <div className="w-64 h-screen flex flex-col border-r border-border bg-card" style={{ background: 'rgba(15,18,25,0.8)', backdropFilter: 'blur(16px)' }}>
       <div className="p-5 flex items-center gap-2.5">
         <div className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center">
           <FiTrendingUp className="w-4 h-4 text-primary-foreground" />

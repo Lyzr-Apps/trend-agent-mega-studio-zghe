@@ -90,7 +90,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         </div>
 
         {report.executive_summary && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base flex items-center gap-2">
                 <FiBookOpen className="w-4 h-4 text-primary" /> Executive Summary
@@ -101,7 +101,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         )}
 
         {insights.length > 0 && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base flex items-center gap-2">
                 <FiTarget className="w-4 h-4 text-primary" /> Key Insights
@@ -119,7 +119,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         )}
 
         {patterns.length > 0 && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base flex items-center gap-2">
                 <FiTrendingUp className="w-4 h-4 text-primary" /> Emerging Patterns
@@ -137,7 +137,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         )}
 
         {report.market_outlook && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base flex items-center gap-2">
                 <FiBarChart2 className="w-4 h-4 text-primary" /> Market Outlook
@@ -149,7 +149,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {risks.length > 0 && (
-            <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+            <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
               <CardHeader className="pb-2">
                 <CardTitle className="text-base flex items-center gap-2">
                   <FiAlertTriangle className="w-4 h-4 text-destructive" /> Risks
@@ -169,7 +169,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
           )}
 
           {opportunities.length > 0 && (
-            <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+            <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
               <CardHeader className="pb-2">
                 <CardTitle className="text-base flex items-center gap-2">
                   <FiTarget className="w-4 h-4 text-primary" /> Opportunities
@@ -190,7 +190,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         </div>
 
         {recommendations.length > 0 && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base">Recommendations</CardTitle>
             </CardHeader>
@@ -205,7 +205,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         )}
 
         {report.full_report && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base">Full Report</CardTitle>
             </CardHeader>
@@ -214,7 +214,7 @@ export default function ReportDetailSection({ report, onBack }: ReportDetailSect
         )}
 
         {sources.length > 0 && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardHeader className="pb-2">
               <CardTitle className="text-base flex items-center gap-2">
                 <FiLink className="w-4 h-4 text-primary" /> Sources

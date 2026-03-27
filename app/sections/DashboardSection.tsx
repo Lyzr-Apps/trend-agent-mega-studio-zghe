@@ -110,7 +110,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
         </div>
 
         {/* Scan Form */}
-        <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+        <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
           <CardContent className="p-5">
             <div className="flex gap-3">
               <div className="relative flex-1">
@@ -145,7 +145,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
 
         {/* Scanning Skeleton */}
         {scanning && (
-          <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+          <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
             <CardContent className="p-6 space-y-4">
               <div className="flex items-center gap-3">
                 <FiLoader className="w-5 h-5 text-primary animate-spin" />
@@ -175,7 +175,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
             </div>
 
             {displayReport.executive_summary && (
-              <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+              <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                 <CardHeader className="pb-2">
                   <CardTitle className="text-sm flex items-center gap-2">
                     <FiBookOpen className="w-4 h-4 text-primary" /> Executive Summary
@@ -188,7 +188,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
             {(Array.isArray(displayReport.key_insights) ? displayReport.key_insights : []).length > 0 && (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
                 {(Array.isArray(displayReport.key_insights) ? displayReport.key_insights : []).map((ins, i) => (
-                  <Card key={i} style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+                  <Card key={i} style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                     <CardContent className="p-4">
                       <div className="flex items-start gap-2 mb-1.5">
                         <FiTarget className="w-3.5 h-3.5 text-primary mt-0.5 flex-shrink-0" />
@@ -202,7 +202,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
             )}
 
             {(Array.isArray(displayReport.emerging_patterns) ? displayReport.emerging_patterns : []).length > 0 && (
-              <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+              <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                 <CardHeader className="pb-2">
                   <CardTitle className="text-sm flex items-center gap-2">
                     <FiTrendingUp className="w-4 h-4 text-primary" /> Emerging Patterns
@@ -221,7 +221,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
               {(Array.isArray(displayReport.risks) ? displayReport.risks : []).length > 0 && (
-                <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+                <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                   <CardHeader className="pb-2">
                     <CardTitle className="text-sm flex items-center gap-2">
                       <FiAlertTriangle className="w-4 h-4 text-destructive" /> Risks
@@ -240,7 +240,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
                 </Card>
               )}
               {(Array.isArray(displayReport.opportunities) ? displayReport.opportunities : []).length > 0 && (
-                <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+                <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                   <CardHeader className="pb-2">
                     <CardTitle className="text-sm flex items-center gap-2">
                       <FiTarget className="w-4 h-4 text-primary" /> Opportunities
@@ -261,7 +261,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
             </div>
 
             {displayReport.market_outlook && (
-              <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+              <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                 <CardHeader className="pb-2">
                   <CardTitle className="text-sm flex items-center gap-2">
                     <FiBarChart2 className="w-4 h-4 text-primary" /> Market Outlook
@@ -272,7 +272,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
             )}
 
             {(Array.isArray(displayReport.recommendations) ? displayReport.recommendations : []).length > 0 && (
-              <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+              <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                 <CardHeader className="pb-2">
                   <CardTitle className="text-sm">Recommendations</CardTitle>
                 </CardHeader>
@@ -287,7 +287,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
             )}
 
             {(Array.isArray(displayReport.sources) ? displayReport.sources : []).length > 0 && (
-              <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+              <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
                 <CardHeader className="pb-2">
                   <CardTitle className="text-sm flex items-center gap-2">
                     <FiLink className="w-4 h-4 text-primary" /> Sources
@@ -320,7 +320,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
                   <Card
                     key={report.id}
                     className="cursor-pointer transition-all duration-200 hover:shadow-md hover:-translate-y-0.5"
-                    style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}
+                    style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}
                     onClick={() => onViewReport(report)}
                   >
                     <CardContent className="p-4 space-y-1.5">
@@ -341,7 +341,7 @@ export default function DashboardSection({ reports, onScan, scanning, latestRepo
         )}
 
         {/* Agent Info */}
-        <Card className="mt-4" style={{ background: 'rgba(255,255,255,0.5)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+        <Card className="mt-4" style={{ background: 'rgba(20,24,33,0.6)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
           <CardContent className="p-4">
             <p className="text-xs font-medium text-muted-foreground mb-2">Powered by</p>
             <div className="flex flex-wrap gap-3">

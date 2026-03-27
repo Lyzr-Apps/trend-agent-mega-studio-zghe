@@ -187,7 +187,7 @@ export default function Page() {
     <ErrorBoundary>
       <div
         className="min-h-screen flex bg-background text-foreground font-sans"
-        style={{ background: 'linear-gradient(135deg, hsl(160 40% 94%) 0%, hsl(180 35% 93%) 30%, hsl(160 35% 95%) 60%, hsl(140 40% 94%) 100%)' }}
+        style={{ background: 'linear-gradient(135deg, hsl(220 20% 7%) 0%, hsl(220 22% 9%) 30%, hsl(225 20% 8%) 60%, hsl(220 20% 7%) 100%)' }}
       >
         <SidebarSection
           activeScreen={screen === 'report_detail' ? 'dashboard' : screen}

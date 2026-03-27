@@ -79,7 +79,7 @@ export default function AdminSection({ currentUserEmail }: AdminSectionProps) {
           </div>
         )}
 
-        <Card style={{ background: 'rgba(255,255,255,0.75)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.18)' }}>
+        <Card style={{ background: 'rgba(20,24,33,0.85)', backdropFilter: 'blur(16px)', border: '1px solid rgba(255,255,255,0.06)' }}>
           <CardHeader className="pb-2">
             <CardTitle className="text-base">Registered Users ({users.length})</CardTitle>
           </CardHeader>
